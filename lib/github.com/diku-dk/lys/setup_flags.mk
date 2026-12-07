@@ -1,4 +1,4 @@
-LYS_BACKEND?=opencl
+LYS_BACKEND?=multicore
 LYS_FRONTEND?=sdl
 LYS_TTF?=0
 

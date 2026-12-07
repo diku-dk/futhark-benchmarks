@@ -6,7 +6,7 @@ open import "ordkey"
 import "hash"
 
 module type key = {
-  type ctx
+  type~ ctx
   type key
   type const
   type hash

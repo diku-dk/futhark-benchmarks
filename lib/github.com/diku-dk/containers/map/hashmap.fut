@@ -16,7 +16,7 @@ module type two_level_hashmap = {
   type key
 
   -- | The context type.
-  type ctx
+  type~ ctx
 
   -- | The hashmap definition.
   type map 'ctx [n] [f] [m] 'v
@@ -664,7 +664,7 @@ module mk_hashmap_params
     with ctx = K.ctx = {
   module hashmap = mk_two_level_hashmap I U K
   type key = hashmap.key
-  type ctx = hashmap.ctx
+  type~ ctx = hashmap.ctx
 
   type~ map [n] 'v =
     ?[f][m].hashmap.map ctx [n] [f] [m] v
@@ -747,7 +747,7 @@ module mk_hashmap_u32 = mk_hashmap_params i32 u32
 module type open_addressing_hashmap = {
   type key
 
-  type ctx
+  type~ ctx
 
   type map 'ctx [n] [f] 'v
 
@@ -1105,7 +1105,7 @@ module mk_linear_hashmap (K: hashkey with hash = u64)
   }
 
   type key = hashmap.key
-  type ctx = hashmap.ctx
+  type~ ctx = hashmap.ctx
 
   type~ map [n] 'v =
     ?[f].hashmap.map ctx [n] [f] v

@@ -14,7 +14,7 @@ module type set = {
   type key
 
   -- | The context type.
-  type ctx
+  type~ ctx
 
   -- | The type of sets of size `n`.
   type~ set [n]

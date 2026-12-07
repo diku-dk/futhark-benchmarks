@@ -49,7 +49,7 @@ module slice : slice = {
 -- | Encoder that can encode a type to a sequence of other types.
 module type encoder = {
   -- | The type that will be encoded.
-  type t
+  type~ t
 
   -- | The type that will be encoded to
   type u

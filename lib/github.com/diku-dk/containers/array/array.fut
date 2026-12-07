@@ -143,7 +143,7 @@ module type array_key = {
   type key
 
   -- | The context type.
-  type ctx
+  type~ ctx
 
   -- | The random number generator.
   type rng

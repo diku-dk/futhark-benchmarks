@@ -12,7 +12,7 @@ import "map"
 module type eytzinger_unlifted = {
   type key
 
-  type ctx
+  type~ ctx
 
   type map 'ctx [n] [f] 'v
 
@@ -296,7 +296,7 @@ module mk_eytzinger (K: ordkey)
   module eytzinger = mk_eytzinger_unlifted K
 
   type key = eytzinger.key
-  type ctx = eytzinger.ctx
+  type~ ctx = eytzinger.ctx
 
   type~ map [n] 'v =
     ?[f].eytzinger.map ctx [n] [f] v

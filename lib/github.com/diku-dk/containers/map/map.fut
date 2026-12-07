@@ -31,7 +31,7 @@ module type map = {
   type key
 
   -- | The context type.
-  type ctx
+  type~ ctx
 
   -- | The map type, which contains `n` mappings of keys to values of type `v`.
   type~ map [n] 'v

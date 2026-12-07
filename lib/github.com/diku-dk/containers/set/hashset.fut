@@ -16,10 +16,10 @@ module type two_level_hashset = {
   type key
 
   -- | The context type.
-  type ctx
+  type~ ctx
 
   -- | The hashset type.
-  type hashset [n] [f] [m]
+  type~ hashset [n] [f] [m]
 
   -- | Check if a key is member of the hashset.
   --
@@ -93,9 +93,9 @@ module mk_two_level_hashset
     with ctx = K.ctx = {
   module hashmap = mk_two_level_hashmap I U K
   type key = hashmap.key
-  type ctx = hashmap.ctx
+  type~ ctx = hashmap.ctx
 
-  type hashset [n] [f] [m] =
+  type~ hashset [n] [f] [m] =
     hashmap.map ctx [n] [f] [m] ()
 
   def from_array [u]
@@ -171,7 +171,7 @@ module mk_hashset_params
     with ctx = K.ctx = {
   module hashset = mk_two_level_hashset I U K
   type key = hashset.key
-  type ctx = hashset.ctx
+  type~ ctx = hashset.ctx
 
   type~ set [n] = ?[f][m].hashset.hashset [n] [f] [m]
 
