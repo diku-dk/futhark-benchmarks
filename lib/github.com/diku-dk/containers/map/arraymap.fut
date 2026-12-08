@@ -70,14 +70,14 @@ module mk_arraymap (K: ordkey) : map with key = K.key with ctx = K.ctx = {
       |> unzip
     in {keys, vals, ctx}
 
-  def from_array_nodup [u] 'v (ctx: ctx) (kvs: [u](key, v)) : ?[n].map [n] v =
+  def from_array_nodup [n] 'v (ctx: ctx) (kvs: [n](key, v)) : map [n] v =
     let (keys, vals) =
       kvs
       |> merge_sort_by_key (.0) (\x y -> (ctx, x) K.<= (ctx, y))
       |> unzip
     in {keys, vals, ctx}
 
-  def from_array_rep_nodup [n] 'v (ctx: ctx) (keys: [n]key) (v: v) : ?[n].map [n] v =
+  def from_array_rep_nodup [n] 'v (ctx: ctx) (keys: [n]key) (v: v) : map [n] v =
     let keys =
       keys
       |> merge_sort (\x y -> (ctx, x) K.<= (ctx, y))

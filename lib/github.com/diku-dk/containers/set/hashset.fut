@@ -103,9 +103,9 @@ module mk_two_level_hashset
                  (keys: [u]key) : ?[n][f][m].hashset [n] [f] [m] =
     hashmap.from_array_rep ctx keys ()
 
-  def from_array_nodup [u]
+  def from_array_nodup [n]
                        (ctx: ctx)
-                       (keys: [u]key) : ?[n][f][m].hashset [n] [f] [m] =
+                       (keys: [n]key) : ?[f][m].hashset [n] [f] [m] =
     hashmap.from_array_rep_nodup ctx keys ()
 
   def to_array [n] [f] [m] (set: hashset [n] [f] [m]) : []key =

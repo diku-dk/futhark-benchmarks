@@ -1,5 +1,5 @@
 require {
-  github.com/diku-dk/containers 0.11.0 #3851786eb361704d2463e06b2bcfcbe7fde894fb
+  github.com/diku-dk/containers 0.11.1 #f304122c3db7e8f4332b47d32f1208975869f0e1
   github.com/diku-dk/linalg 0.6.10 #42114254c819b4b50cf546139a0b48b6fe1a3c30
   github.com/diku-dk/autodiff 0.2.4 #d41db4938a4ff9be27db975e7a53ff215c906e82
   github.com/diku-dk/date 1.1.0 #b8726460861e9b5b2279356706973d482c951db8
