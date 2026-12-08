@@ -295,7 +295,7 @@ module lys : lys with text_content = text_content = {
     case _ -> s
 
   def render (s: state) : [][]argb.colour =
-    let render f =
+    let render (f: f32 -> (w: i64) -> (h: i64) -> f32 -> f32 -> f32 -> f32 -> [h][w]u32) =
       f s.time
         s.screen_size.width
         s.screen_size.height
